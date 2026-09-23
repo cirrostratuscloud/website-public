@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "AWS Cost Optimization Guide — Practical Steps to Cut Your Bill"
+title: "AWS Cost Optimization Guide - Practical Steps to Cut Your Bill"
 date: 2024-11-20
 categories: [aws, cost-optimisation, finops]
 description: "A practical guide to reducing your AWS bill: find unused resources, check your architecture, rightsize instances, schedule environments, and commit to savings plans."

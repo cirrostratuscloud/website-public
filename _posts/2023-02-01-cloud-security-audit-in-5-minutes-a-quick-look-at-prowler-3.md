@@ -3,7 +3,7 @@ layout: default
 title: "Cloud Security Audit in 5 Minutes with Prowler 3"
 date: 2023-02-01
 categories: [aws, security, prowler, compliance]
-description: "Run a quick AWS security audit using Prowler 3 from CloudShell. Get an HTML report covering 247 checks in minutes — find misconfigurations, exposed secrets, and missing MFA."
+description: "Run a quick AWS security audit using Prowler 3 from CloudShell. Get an HTML report covering 247 checks in minutes - find misconfigurations, exposed secrets, and missing MFA."
 excerpt: "Security is job zero. At least, that's what we say. In reality, business value comes first most of the time. Let's make security quick and easy with Prowler 3."
 image: /assets/img/posts/c2867767cc12.png
 slug: cloud-security-audit-in-5-minutes-a-quick-look-at-prowler-3
@@ -93,4 +93,4 @@ Even though I'm positive Prowler is something that should be in your toolset, we
 
 ---
 
-*Want a thorough security review of your AWS account beyond what automated tools catch? I offer [security audits and architecture reviews](/services) for small teams. [Let's chat](/contact).*
+*Want a thorough security review of your AWS account beyond what automated tools catch? I offer [security audits and architecture reviews](/services). [Let's chat](/contact).*

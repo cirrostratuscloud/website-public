@@ -17,7 +17,7 @@ why, and the choices you have.
 
 The data controller for this website is:
 
-- **Cirrostratus** — Yannick Van Rooyen
+- **Cirrostratus** - Yannick Van Rooyen
 - Email: [contact@cirrostratus.cloud](mailto:contact@cirrostratus.cloud)
 
 ## What we collect
@@ -60,7 +60,7 @@ address, and message) solely to respond to your enquiry.
 | Cookie | Purpose | Set when |
 | --- | --- | --- |
 | `cs-consent` | Remembers your cookie choice (local storage). | Always, once you choose. |
-| `_ga`, `_ga_*` | Google Analytics — distinguishes visitors and sessions. | Only after you Accept. |
+| `_ga`, `_ga_*` | Google Analytics - distinguishes visitors and sessions. | Only after you Accept. |
 
 The `cs-consent` value is stored in your browser's local storage and is not sent
 to any server. It is strictly necessary to remember your consent preference.

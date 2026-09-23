@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Deploying CDK to AWS Using Bitbucket Pipelines and OIDC — No Access Keys"
+title: "Deploying CDK to AWS Using Bitbucket Pipelines and OIDC - No Access Keys"
 date: 2022-03-13
 categories: [aws-cdk, bitbucket, infrastructure, aws, oidc, ci-cd]
 description: "How to deploy AWS CDK using Bitbucket Pipelines with OIDC authentication instead of IAM access keys. Step-by-step guide with working pipeline configuration."
-excerpt: "A step-by-step guide to deploying CDK apps via Bitbucket Pipelines using OIDC — eliminating the need for long-lived IAM access keys."
+excerpt: "A step-by-step guide to deploying CDK apps via Bitbucket Pipelines using OIDC - eliminating the need for long-lived IAM access keys."
 slug: deploying-cdk-to-aws-using-bitbucket-pipelines-and-oidc
 ---
 

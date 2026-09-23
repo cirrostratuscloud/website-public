@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Introducing the AWS Free Tier Stack — Budget Alerts and Security Checks for New AWS Users"
+title: "Introducing the AWS Free Tier Stack - Budget Alerts and Security Checks for New AWS Users"
 date: 2024-05-06
 categories: [aws, aws-free-tier, cloudformation, security]
 description: "A free CloudFormation stack that sets up budget alerts, root user security checks, and CloudTrail for new AWS accounts. Deploy in minutes to avoid surprise bills."
-excerpt: "Many people taking the dive into AWS have a bad first experience — an unexpected bill that's much higher than expected. The AWS Free Tier Stack helps new users with early warnings and security basics."
+excerpt: "Many people taking the dive into AWS have a bad first experience - an unexpected bill that's much higher than expected. The AWS Free Tier Stack helps new users with early warnings and security basics."
 image: /assets/img/posts/24a3513c041e.jpeg
 slug: introducing-the-aws-free-tier-stack
 ---

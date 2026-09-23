@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "AWS Sovereign Cloud Consulting — European Data Sovereignty & Compliance"
-description: "Expert guidance on AWS European Sovereign Cloud: architecture design, encryption, access controls, and regulatory compliance for GDPR, DORA, and NIS2."
+title: "AWS Sovereign Cloud Consulting - European Data Sovereignty & Compliance"
+description: "Practical help with the AWS European Sovereign Cloud: architecture, encryption, access controls, and mapping it all to GDPR, DORA, and NIS2."
 ---
 
 # AWS Sovereign Cloud
 
-Using the AWS Sovereign Cloud requires in-depth knowledge of AWS — it's not a magic switch that automatically makes you compliant. Simply deploying workloads on the sovereign cloud doesn't guarantee that your business meets European data sovereignty requirements. The architecture, configurations, access controls, and operational processes all need to be carefully designed and validated.
+The AWS Sovereign Cloud isn't a switch you flip to become compliant. Deploying your workloads there doesn't, on its own, mean your business meets European data sovereignty requirements. The architecture, the configuration, the access controls, the way you actually operate day to day - all of it has to be designed for the job and checked.
 
-## Why You Need Expert Guidance
+## Why it's worth getting help
 
-- **Sovereignty is more than a region**: Data residency is just one piece of the puzzle. True sovereignty involves encryption key management, access restrictions, operational controls, and audit trails — all of which need deliberate design.
-- **Shared responsibility still applies**: AWS provides the sovereign infrastructure, but you're responsible for how you configure and use it. Misconfigurations can undermine the sovereignty guarantees you're counting on.
-- **Regulatory complexity**: European data sovereignty regulations are nuanced and evolving. Understanding how AWS Sovereign Cloud maps to specific regulatory requirements (GDPR, DORA, NIS2, sector-specific rules) takes real expertise.
+- **Sovereignty is more than picking a region**: Data residency is only part of it. You also have to deal with encryption key management, who can access what, operational controls, and audit trails, and none of that happens by accident.
+- **The shared responsibility model doesn't go away**: AWS gives you the sovereign infrastructure, but how you configure and use it is on you. One bad setting can quietly undo the guarantees you were relying on.
+- **The regulations are a moving target**: European data sovereignty rules are detailed and they keep changing. Mapping AWS Sovereign Cloud to the specifics of GDPR, DORA, NIS2, and whatever applies to your sector takes some experience.
 
 ## How I Can Help
 
 - Assessing whether AWS Sovereign Cloud is the right fit for your specific compliance requirements
-- Designing architectures that fully leverage sovereignty controls — not just deploying in the right region
+- Designing architectures that fully leverage sovereignty controls - not just deploying in the right region
 - Implementing proper encryption, key management, and access policies
 - Ensuring your operational processes align with sovereignty requirements
 - Bridging the gap between your compliance team and your engineering team

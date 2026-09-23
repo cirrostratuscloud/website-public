@@ -1,32 +1,32 @@
 ---
 layout: default
-title: "About — Yannick Van Rooyen, Freelance AWS Consultant"
-description: "Senior DevOps Engineer and AWS Specialist with deep expertise in Terraform, CDK, and cloud architecture. Helping small teams build scalable, secure AWS infrastructure."
+title: "About - Yannick Van Rooyen, Freelance AWS Consultant"
+description: "Freelance DevOps engineer and AWS specialist. I help teams - SaaS, ISVs, e-commerce, and beyond - tame their AWS infrastructure with Terraform, CDK, and sensible architecture."
 ---
 
 # About Me
 
 ![Yannick Van Rooyen]({{ '/assets/img/yannick_small.jpeg' | relative_url }})
 
-I'm a Senior DevOps Engineer and AWS Specialist with deep expertise in cloud infrastructure, infrastructure as code, and technical leadership. I help organizations build scalable, secure, and cost-effective AWS environments.
+I'm Yannick, a freelance DevOps engineer and AWS specialist. I help teams with AWS - whether you're a SaaS ISV hosting your platform, an online retailer, or taking your very first steps into the cloud. That might mean building a solid foundation from scratch, or getting an existing setup cheaper, more reliable, and a lot less scary to operate.
 
 ## Background
 
-With years of hands-on experience across AWS services, DevOps practices, and infrastructure automation, I've worked with teams of all sizes—from startups to enterprises—to design and implement cloud solutions that drive real business value.
+I've worked with startups, scale-ups, and a few larger companies. Sometimes that means starting from a blank account and laying down a solid foundation from day one. Other times it's the messy middle, where the infrastructure grew faster than anyone planned for. I enjoy both: setting things up right the first time, and untangling a setup that has outgrown its original design so the team can reason about it again.
 
-My focus is on:
-- **Modern Infrastructure as Code**: Terraform, OpenTofu, Terragrunt, AWS CDK, and CloudFormation
-- **AWS Architecture**: Multi-account strategies, security, cost optimization, and well-architected reviews
-- **DevOps Transformation**: CI/CD pipelines, automation, and observability
-- **Technical Leadership**: Mentoring teams and guiding architectural decisions
+Most of my time goes into:
+- **Infrastructure as Code**: Terraform, OpenTofu, Terragrunt, AWS CDK, and CloudFormation
+- **AWS architecture**: multi-account setups, security, cost optimization, and Well-Architected reviews
+- **DevOps**: CI/CD pipelines, automation, and monitoring that people actually look at
+- **Working with teams**: mentoring engineers and helping them make the call on the tricky decisions
 
-## What I Believe
+## How I think about it
 
-Great infrastructure is invisible—it just works. I'm passionate about building systems that are reliable, maintainable, and cost-effective. I believe in automation, documentation, and continuous improvement.
+The best infrastructure is the kind nobody has to think about. If you're paging through dashboards at 2am, something upstream went wrong. I'd rather spend the effort making deploys boring and bills predictable than firefighting later. Automate the repetitive stuff, write down the decisions, and fix things properly instead of patching around them.
 
 ## Let's Connect
 
-I'm always interested in discussing AWS, DevOps, and infrastructure challenges. Feel free to reach out:
+Happy to talk through whatever AWS or DevOps problem you're chewing on. Reach out:
 
 - **Email**: [contact@cirrostratus.cloud](mailto:contact@cirrostratus.cloud)
 - **LinkedIn**: [Yannick Van Rooyen](https://www.linkedin.com/in/yannickvanrooyen/)

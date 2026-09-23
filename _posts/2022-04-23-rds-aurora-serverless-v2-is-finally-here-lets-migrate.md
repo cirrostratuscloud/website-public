@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "RDS Aurora Serverless v2 Migration Guide — Step by Step"
+title: "RDS Aurora Serverless v2 Migration Guide - Step by Step"
 date: 2022-04-23
 categories: [aws, databases, mysql, postgresql, serverless, rds]
 description: "Step-by-step guide to migrating an existing RDS Aurora MySQL or PostgreSQL cluster to Aurora Serverless v2 with minimal downtime using failover."

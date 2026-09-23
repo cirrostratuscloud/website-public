@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Out Of Memory Issues on ECS Fargate Containers — Root Cause and Fix"
+title: "Out Of Memory Issues on ECS Fargate Containers - Root Cause and Fix"
 date: 2024-06-03
 categories: [aws, docker, ecs]
 description: "Why ECS Fargate containers get OOM killed even when metrics look fine. The problem is /proc/meminfo reporting host memory. Here's how to fix it with cgroup limits."
@@ -74,4 +74,4 @@ I hope the above helped you getting some stability in your environment. As a clo
 
 ---
 
-*Running into infrastructure issues like this regularly? I help small teams get their AWS environments stable and performant. Check out my [AWS consulting services](/services) or [get in touch](/contact) for a free consultation.*
+*Running into infrastructure issues like this regularly? I help teams get their AWS environments stable and performant. Check out my [AWS consulting services](/services) or [get in touch](/contact) for a free consultation.*

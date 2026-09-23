@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "AWS & DevOps Blog — Practical Guides for Small Engineering Teams"
-description: "Practical AWS and DevOps articles: cost optimization, ECS troubleshooting, Terraform patterns, security audits, and infrastructure automation for small teams."
+title: "AWS & DevOps Blog - Practical writeups and sometimes some good fun."
+description: "Practical AWS and DevOps articles: cost optimization, troubleshooting, Terraform patterns, security audits, and infrastructure automation."
 ---
 
 # Blog
 
-Practical AWS and DevOps insights for teams shipping software on AWS. No theory — just things that actually work.
+Practical AWS and DevOps insights for teams shipping software on AWS. No theory - just things that actually work.
 
 ---
 

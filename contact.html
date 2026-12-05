@@ -6,7 +6,7 @@ description: "Book a free 30-minute consultation to discuss your AWS infrastruct
 
 <h1>Get In Touch</h1>
 
-<p>Ready to transform your infrastructure? Let's discuss how Cirrostratus can help your organization.</p>
+<p>Tell me what needs to be designed, fixed, or optimized on AWS.</p>
 
 <h2>Contact Form</h2>
 
@@ -30,11 +30,11 @@ description: "Book a free 30-minute consultation to discuss your AWS infrastruct
         <label for="project-type">Project Type</label>
         <select id="project-type" name="project-type">
             <option value="">Select...</option>
-            <option value="aws-migration">AWS Migration</option>
-            <option value="devops-transformation">DevOps Transformation</option>
-            <option value="terraform-consulting">Terraform Consulting</option>
-            <option value="architecture-review">Architecture Review</option>
-            <option value="team-training">Team Training</option>
+            <option value="design">Design / Architecture</option>
+            <option value="fix">Fix / Troubleshoot</option>
+            <option value="optimize">Optimize (cost, reliability, performance)</option>
+            <option value="migration">Migration</option>
+            <option value="iac-cicd">Infrastructure as Code / CI/CD</option>
             <option value="other">Other</option>
         </select>
     </div>
@@ -45,6 +45,10 @@ description: "Book a free 30-minute consultation to discuss your AWS infrastruct
             placeholder="Tell me about your project, timeline, and goals..."></textarea>
     </div>
 
+    <div class="hp-field" aria-hidden="true">
+        <label for="website">Leave this field empty</label>
+        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+    </div>
     <button type="submit">Send Message</button>
 </form>
 
@@ -85,6 +89,13 @@ description: "Book a free 30-minute consultation to discuss your AWS infrastruct
                 const data = Object.fromEntries(formData);
 
                 const statusDiv = document.getElementById('form-status');
+                if (data.website) {
+                    // Honeypot filled: a bot. Pretend success, send nothing.
+                    statusDiv.style.display = 'block';
+                    statusDiv.innerHTML = 'Message sent successfully! I\'ll get back to you soon.';
+                    statusDiv.className = 'status-success';
+                    return;
+                }
                 statusDiv.style.display = 'block';
                 statusDiv.innerHTML = 'Sending message...';
                 statusDiv.className = 'status-sending';
@@ -104,7 +115,8 @@ description: "Book a free 30-minute consultation to discuss your AWS infrastruct
                             email: data.email,
                             message: data.message,
                             company: data.company || '',
-                            'project-type': data['project-type'] || ''
+                            'project-type': data['project-type'] || '',
+                            website: data.website || ''
                         })
                     });
 
@@ -132,6 +144,13 @@ description: "Book a free 30-minute consultation to discuss your AWS infrastruct
 </script>
 
 <style>
+    .hp-field {
+        position: absolute;
+        left: -10000px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+    }
     .form-group {
         margin-bottom: 1rem;
     }

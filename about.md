@@ -1,18 +1,18 @@
 ---
 layout: default
 title: "About - Yannick Van Rooyen, Freelance AWS Consultant"
-description: "Freelance DevOps engineer and AWS specialist. I help teams - SaaS, ISVs, e-commerce, and beyond - tame their AWS infrastructure with Terraform, CDK, and sensible architecture."
+description: "Freelance DevOps engineer and AWS specialist. I design, fix, and optimize AWS platforms with Terraform, CDK, and sensible architecture."
 ---
 
 # About Me
 
 ![Yannick Van Rooyen]({{ '/assets/img/yannick_small.jpeg' | relative_url }})
 
-I'm Yannick, a freelance DevOps engineer and AWS specialist. I help teams with AWS - whether you're a SaaS ISV hosting your platform, an online retailer, or taking your very first steps into the cloud. That might mean building a solid foundation from scratch, or getting an existing setup cheaper, more reliable, and a lot less scary to operate.
+I'm Yannick, a freelance DevOps engineer and AWS specialist. I design, fix, and optimize AWS platforms. That might mean building a solid foundation from scratch, or taking an existing setup and making it cheaper, more reliable, and easier to operate.
 
 ## Background
 
-I've worked with startups, scale-ups, and a few larger companies. Sometimes that means starting from a blank account and laying down a solid foundation from day one. Other times it's the messy middle, where the infrastructure grew faster than anyone planned for. I enjoy both: setting things up right the first time, and untangling a setup that has outgrown its original design so the team can reason about it again.
+I've worked with organizations of all sizes, from startups to large enterprises. Sometimes that means starting from a blank account and laying down a solid foundation from day one. Other times it's the messy middle, where the infrastructure grew faster than anyone planned for. I enjoy both: setting things up right the first time, and untangling a setup that has outgrown its original design so the team can reason about it again.
 
 Most of my time goes into:
 - **Infrastructure as Code**: Terraform, OpenTofu, Terragrunt, AWS CDK, and CloudFormation

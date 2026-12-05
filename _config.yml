@@ -1,6 +1,6 @@
 title: Cirrostratus
-description: "Freelance AWS consultant helping small product teams fix their cloud infrastructure - architecture, cost optimization, DevOps, and IaC done right."
-tagline: "AWS Consulting for Small Teams"
+description: "Freelance AWS consultant. Call me when your AWS platform needs to be designed, fixed, or optimized: architecture, cost, reliability, and infrastructure as code."
+tagline: "AWS Architecture, Fixes & Optimization"
 remote_theme: pages-themes/hacker@v0.2.0
 url: "https://www.cirrostratus.cloud"
 
@@ -21,11 +21,6 @@ navigation:
     url: /
   - title: Services
     url: /services
-    dropdown:
-      - title: AWS for Startups
-        url: /services/aws-for-startups
-      - title: AWS Sovereign Cloud
-        url: /services/aws-sovereign-cloud
   - title: Blog
     url: /blog
   - title: About
@@ -45,6 +40,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-paginate
   - jekyll-remote-theme
+  - jekyll-redirect-from
 
 # SEO
 linkedin:

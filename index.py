@@ -36,6 +36,13 @@ def handler(event, context):
     
     try:
         body = json.loads(event.get('body', '{}'))
+        # Honeypot: real users never fill this hidden field. Return success silently.
+        if body.get('website'):
+            return {
+                'statusCode': 200,
+                'headers': cors_headers,
+                'body': json.dumps({'success': True})
+            }
         name = body.get('name', '')
         email = body.get('email', '')
         message = body.get('message', '')

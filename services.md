@@ -5,7 +5,7 @@ description: "AWS consulting services. I design cloud platforms, fix infrastruct
 ---
 # AWS Consulting Services
 
-I design, fix, and optimize AWS platforms for organizations of all sizes. The start can be a new account, an old setup with no plan, or a bill that you do not understand. The method is the same each time. I examine what exists, I make a plan, and I deliver a result that your team can operate.
+I design, fix, and optimize infrastructure on AWS for organizations of all sizes. The start can be a new account, an old setup with no plan, or a bill that you do not understand. The method is the same each time. I examine what exists, I make a plan, and I deliver a result that your team can operate.
 
 ## Design
 - **Multi-account setup**: AWS Organizations, guardrails, and an account structure that can grow.

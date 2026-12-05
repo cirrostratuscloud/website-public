@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "About: Yannick Van Rooyen, Freelance AWS Consultant"
-description: "Freelance DevOps engineer and AWS specialist. I design, fix, and optimize AWS platforms with Terraform, CDK, and sound architecture."
+description: "Freelance DevOps engineer and AWS specialist. I design, fix, and optimize infrastructure on AWS with Terraform, CDK, and sound architecture."
 ---
 
 # About Me
 
 ![Yannick Van Rooyen]({{ '/assets/img/yannick_small.jpeg' | relative_url }})
 
-I am Yannick, a freelance DevOps engineer and AWS specialist. I design, fix, and optimize AWS platforms. I build new platforms from nothing. I also make existing setups cheaper, more reliable, and easier to operate.
+I am Yannick, a freelance DevOps engineer and AWS specialist. I design, fix, and optimize infrastructure on AWS. I build new platforms from nothing. I also make existing setups cheaper, more reliable, and easier to operate.
 
 ## Background
 

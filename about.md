@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "About - Yannick Van Rooyen, Freelance AWS Consultant"
+title: "About: Yannick Van Rooyen, Freelance AWS Consultant"
 description: "Freelance DevOps engineer and AWS specialist. I design, fix, and optimize AWS platforms with Terraform, CDK, and sensible architecture."
 ---
 
@@ -8,17 +8,17 @@ description: "Freelance DevOps engineer and AWS specialist. I design, fix, and o
 
 ![Yannick Van Rooyen]({{ '/assets/img/yannick_small.jpeg' | relative_url }})
 
-I'm Yannick, a freelance DevOps engineer and AWS specialist. I design, fix, and optimize AWS platforms. That might mean building a solid foundation from scratch, or taking an existing setup and making it cheaper, more reliable, and easier to operate.
+I'm Yannick, a freelance DevOps engineer and AWS specialist. I design, fix, and optimize AWS platforms. That can mean building from scratch, or taking an existing setup and making it cheaper, more reliable, and easier to run.
 
 ## Background
 
-I've worked with organizations of all sizes, from startups to large enterprises. Sometimes that means starting from a blank account and laying down a solid foundation from day one. Other times it's the messy middle, where the infrastructure grew faster than anyone planned for. I enjoy both: setting things up right the first time, and untangling a setup that has outgrown its original design so the team can reason about it again.
+I've worked with organizations of all sizes, from startups to large enterprises. Sometimes I start with a blank account. Other times the infrastructure grew faster than anyone planned. I enjoy both: setting things up right the first time, and untangling a setup that outgrew its design so the team can understand it again.
 
 Most of my time goes into:
 - **Infrastructure as Code**: Terraform, OpenTofu, Terragrunt, AWS CDK, and CloudFormation
-- **AWS architecture**: multi-account setups, security, cost optimization, and Well-Architected reviews
+- **AWS architecture**: multi-account setups, security, cost, and Well-Architected reviews
 - **DevOps**: CI/CD pipelines, automation, and monitoring that people actually look at
-- **Working with teams**: mentoring engineers and helping them make the call on the tricky decisions
+- **Teams**: coaching engineers and helping them decide the hard questions
 
 ## How I think about it
 
